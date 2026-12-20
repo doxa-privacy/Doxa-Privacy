@@ -32,10 +32,13 @@ A privacy notice either discloses these clearly or leaves them ambiguous, and am
 1. [Scan your website](https://doxaprivacycompliance.com/#scan), free and instant
 2. [Take the Compliance Profile](https://doxaprivacycompliance.com/compliance-profile), about 2 minutes
 3. [See pricing](https://doxaprivacycompliance.com/pricing)
+4. [See all products](https://doxaprivacycompliance.com/products)
 
 ## Contact
 
 Questions or partnership inquiries: [doxaprivacycompliance.com/contact](https://doxaprivacycompliance.com/contact)
+
+Follow Doxa on X: [@DoxaPrivacy](https://x.com/DoxaPrivacy)
 
 ---
 
